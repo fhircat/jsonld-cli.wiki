@@ -1,7 +1,15 @@
 
 Example: http://hl7.org/fhir/account-questionnaire.json 
 
-## By Scala
+## By ShExJava
+
+```ttl
+09:35:25.554 [main] WARN  org.fhircat.jsonld.cli.ToRdf - Error writing file: ../json/account-questionnaire.json: Input file ../json/account-questionnaire.json does not pass ShEx validation.
+Invalid shapes: [ValidationResult{node='http://hl7.org/fhir/Questionnaire/qs1', shape='http://hl7.org/fhir/shape/Questionnaire', message='Shape validation failed'}]
+
+```
+
+## By ShExScala
 
 ```ttl
 
